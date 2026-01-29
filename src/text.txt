@@ -3,4 +3,5 @@ Testing Forking
 Example: (Name - Role)
 
 1. Wibisana - Backend Developer and Github Management
-2. Ari Ramadhan - Backend Developer 
+2. Ari Ramadhan - Backend Developer
+3. Indomie Seleraku Rp. 3500
